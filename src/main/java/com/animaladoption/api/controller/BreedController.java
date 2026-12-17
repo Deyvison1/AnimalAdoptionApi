@@ -36,7 +36,6 @@ public class BreedController {
 
 	private final IBreedService service;
 	
-
 	@GetMapping("/{id}")
 	@PreAuthorize(BreedConstants.ADMIN_READ_AUTHORITY)
 	@ApiResponse(responseCode = "200", description = BreedConstants.FIND_BY_ID)
